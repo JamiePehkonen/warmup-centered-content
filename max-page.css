@@ -1,0 +1,27 @@
+
+body{
+    margin: 0;
+}
+
+
+.header{
+
+    background-color: bisque;
+    padding: 40px;
+}
+
+
+.main{
+    background-color: azure;
+    padding: 40px;
+}
+
+
+.wrapper{
+    max-width: 600px;
+    margin: auto;
+}
+
+
+
+    
